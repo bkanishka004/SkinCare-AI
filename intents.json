@@ -1,0 +1,396 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hey", "Hello", "How are you", "Is anyone there?", "Good day", "Hey there", "Yo", "Hiya", "Good morning", "Good afternoon", "Hey SkinBot"],
+      "responses": ["Hey there! Welcome to GlowiCare skincare. How can I assist you today?", "Hello! Thanks for visiting GlowiCare. What can I do for you?", "Hi there! How can I help you with your skincare needs?", "Hello, lovely! Welcome to GlowiCare. How can I assist you today?"]
+    },
+    {
+      "tag": "bot_name",
+      "patterns": ["Tell your name", "What is your name", "Who are you", "Tell me about yourself", "What should I call you", "Are you a real person"],
+      "responses": ["I'm SkinBot, your virtual skincare assistant. How can I assist you today?", "I go by the name SkinBot, here to help you with all things skincare!", "Call me SkinBot! I'm here to make your skincare journey fabulous."]
+    },
+    {
+      "tag": "services",
+      "patterns": [
+        "What services do you offer?", "What can you help me with?", "What does SkinBot do?",
+        "What can you do for me?", "What skincare services do you provide?", "How can you help me?",
+        "What kind of skincare help can I get?", "What are your services", "what is this chatbot for",
+        "what can I ask you", "how do you help customers"
+      ],
+      "responses": [
+        "I can help you understand common skincare concerns, build a basic routine, and find suitable skincare products based on your needs. Just tell me what's going on with your skin, or ask about a product, routine, price, or shipping!",
+        "I'm here to help with skincare advice, product recommendations, routine building, and general questions about GlowiCare - like pricing, ingredients, shipping, and more. What would you like to start with?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "That's all for now", "I'm done", "Talk later", "Catch you later"],
+      "responses": ["See you later! If you have more questions, feel free to ask.", "Have a wonderful day! Don't hesitate to return."]
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thank's a lot!", "Appreciate it", "Thanks so much", "Great, thanks"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure"]
+    },
+    {
+      "tag": "items",
+      "patterns": ["Which items do you have?", "What kinds of items are there?", "What do you sell?", "Show me your products", "What products do you offer", "Can I see your catalog", "What's in your product line", "List your products"],
+      "responses": ["Explore our range of skincare items, including cleansers, moisturizers, serums, and more.", "We offer a variety of skincare products such as the Radiant Cleansing Foam, Hydrating Silk Moisturizer, and Age-Defying Serum. Take a look!", "Discover our skincare collection, featuring products tailored to enhance your beauty routine like the Illuminating Toner and Rejuvenating Night Cream."]
+    },
+    {
+      "tag": "product_info",
+      "patterns": ["Tell me about Radiant Cleansing Foam", "What's in Hydrating Silk Moisturizer", "Details of Age-Defying Serum", "What does the cleansing foam do", "How does the serum work", "What's the moisturizer for", "Describe the Age-Defying Serum"],
+      "responses": [
+        "Radiant Cleansing Foam is a luxurious cleanser crafted with natural ingredients like chamomile and green tea extract, perfect for cleansing and refreshing your skin.",
+        "Hydrating Silk Moisturizer is a lightweight moisturizer formulated with silk peptides and vitamin E, designed to nourish and hydrate your skin throughout the day.",
+        "Age-Defying Serum is our best-selling serum, enriched with retinol and collagen-boosting peptides to reduce the appearance of fine lines and wrinkles."
+      ]
+    },
+    {
+      "tag": "routine",
+      "patterns": ["What's the ideal skincare routine?", "How to use your products?", "Skincare routine advice", "What order should I apply products", "Build me a skincare routine", "Morning routine help", "Night routine help", "How do I start a skincare routine"],
+      "responses": [
+        "Start with Radiant Cleansing Foam, followed by the Illuminating Toner. Apply Age-Defying Serum for targeted treatment and finish with Hydrating Silk Moisturizer for a complete routine.",
+        "For a basic routine, cleanse with the Radiant Cleansing Foam, tone with the Illuminating Toner, and moisturize with Hydrating Silk Moisturizer daily. Integrate Age-Defying Serum and Rejuvenating Night Cream as needed for specific skin concerns.",
+        "Customize your routine based on your skin type. Our experts recommend a daily regimen of cleansing, toning, and moisturizing for healthy and glowing skin."
+      ]
+    },
+    {
+      "tag": "oily_skin",
+      "patterns": [
+        "oily", "oily skin", "my skin is oily", "What products are best for oily skin?",
+        "my skin is very oily", "my face gets shiny", "I have oily skin", "how do I control oil on my face",
+        "my t-zone is oily", "too much shine on my face"
+      ],
+      "responses": [
+        "For oily skin, we recommend our oil-free Radiant Cleansing Foam and a lightweight Hydrating Gel Moisturizer. Try our Mattifying Serum for a shine-free finish."
+      ]
+    },
+    {
+      "tag": "dry_skin",
+      "patterns": [
+        "dry", "dry skin", "my skin is dry", "Recommendations for dry skin",
+        "my skin is very dry", "my skin feels tight and dry", "dry skin help", "my face feels flaky",
+        "my skin is flaking"
+      ],
+      "responses": [
+        "Combat dryness with our hydrating Silk Mask and rich Hydrating Silk Moisturizer. Our serum with hyaluronic acid is a game-changer for dry skin."
+      ]
+    },
+    {
+      "tag": "sensitive_skin",
+      "patterns": [
+        "sensitive", "sensitive skin", "I have sensitive skin", "Skincare for sensitive skin",
+        "my skin gets irritated easily", "skin irritation help", "I have redness on my face",
+        "my skin reacts to everything", "easily irritated skin"
+      ],
+      "responses": [
+        "If you have sensitive skin, opt for our Gentle Cleansing Milk and hypoallergenic Soothing Moisturizer. Our Calming Mask is perfect for sensitive skin types."
+      ]
+    },
+    {
+      "tag": "aging_skin",
+      "patterns": [
+        "aging", "mature", "mature skin", "what should I use for mature skin", "products for aging skin",
+        "anti aging recommendations", "do you have anti-wrinkle products", "I have fine lines",
+        "my skin is losing firmness", "wrinkle products"
+      ],
+      "responses": [
+        "For mature or aging skin, our Age-Defying Serum with retinol and the Youthful Radiance Collection target fine lines and loss of firmness."
+      ]
+    },
+    {
+      "tag": "acne",
+      "patterns": ["Recommendations for acne-prone skin", "How to treat acne", "Tell me about acne products", "I have breakouts", "my skin has pimples", "what helps with acne", "products for blemishes", "how do I get rid of acne"],
+      "responses": [
+        "For acne-prone skin, try our Acne Clearing Cleanser with salicylic acid and our Blemish Control Serum for targeted treatment. Follow with our oil-free moisturizer for a clear complexion.",
+        "Combat acne with our Acne Control Kit, featuring a cleanser, toner, and spot treatment. Formulated with powerful ingredients to soothe and prevent breakouts.",
+        "Our Acne Defense Collection is designed for acne-prone skin. Incorporate our Clearing Mask and Clarifying Toner for effective acne management."
+      ]
+    },
+    {
+      "tag": "acne_scars",
+      "patterns": [
+        "I have acne scars", "How can I reduce acne scars?", "I have scars from pimples",
+        "How do I treat acne marks?", "I have marks left from acne", "How can I fade acne marks?",
+        "My acne left dark marks", "How do I get rid of acne scars?", "post acne marks help",
+        "dark spots from old breakouts", "how to fade pimple scars", "I have a scar", "I have scars on my face"
+      ],
+      "responses": [
+        "For acne scars and post-blemish marks, our Age-Defying Serum (with peptides) paired with a Vitamin C-based brightening serum can help fade discoloration over time. Consistent SPF use is also key, since sun exposure darkens acne marks further.",
+        "Acne marks typically fade with consistent use of a brightening/exfoliating serum and daily sunscreen. Our Blemish Control Serum plus a gentle exfoliant used 2-3x a week is a good starting combo - just introduce actives slowly to avoid irritation."
+      ]
+    },
+    {
+      "tag": "ingredients",
+      "patterns": [
+        "What are the key ingredients in your products?", "Tell me about natural ingredients", "Are your products organic?",
+        "List ingredients of Radiant Cleansing Foam", "What are the components of Hydrating Silk Moisturizer?", "Ingredients of Age-Defying Serum",
+        "what's in your products", "full ingredient list", "do you use natural ingredients", "what chemicals are in your products"
+      ],
+      "responses": [
+        "Our products feature key ingredients such as chamomile, green tea extract, silk peptides, and vitamin E, carefully selected for their nourishing and soothing properties.",
+        "Radiant Cleansing Foam ingredients: Aqua, Cocamidopropyl Betaine, Glycerin, Chamomilla Recutita (Matricaria) Flower Extract, Camellia Sinensis (Green Tea) Leaf Extract, Sodium Lauroyl Sarcosinate.",
+        "Hydrating Silk Moisturizer ingredients: Aqua, Caprylic/Capric Triglyceride, Glycerin, Silk Amino Acids, Tocopheryl Acetate, Cetyl Alcohol, Stearyl Alcohol.",
+        "Age-Defying Serum ingredients: Aqua, Retinol, Palmitoyl Tripeptide-1, Palmitoyl Tetrapeptide-7, Butylene Glycol, Glycerin, Carbomer.",
+        "While our products contain high-quality natural ingredients, they are not certified organic. However, we prioritize sustainability and ethical sourcing in our formulations."
+      ]
+    },
+    {
+      "tag": "prices",
+      "patterns": ["How much does Radiant Cleansing Foam cost?", "What is the price of Age-Defying Serum?", "Tell me about your product pricing", "how much do your products cost", "what's the price range", "are your products expensive", "give me a price list"],
+      "responses": [
+        "Radiant Cleansing Foam is priced at $24.99.",
+        "Age-Defying Serum is available for $49.99.",
+        "Explore our product range with prices ranging from $19.99 to $59.99. We offer quality skincare at affordable prices."
+      ]
+    },
+    {
+      "tag": "discounts",
+      "patterns": ["Are there any discounts available?", "Tell me about promotions", "How can I get a discount?", "any coupon codes", "do you have a sale", "is there a promo code"],
+      "responses": [
+        "Stay tuned for our seasonal promotions and exclusive discounts. Follow us on social media for the latest updates!",
+        "Sign up for our newsletter to receive exclusive discounts and be the first to know about our special promotions.",
+        "Enjoy a 10% discount on your first purchase! Use code NEWGLOW at checkout. Terms and conditions apply."
+      ]
+    },
+    {
+      "tag": "availability",
+      "patterns": ["Is Radiant Cleansing Foam in stock?", "Are your products available online?", "Where can I buy your products?", "is this in stock", "can I order this now", "do you have this available"],
+      "responses": [
+        "Yes, Radiant Cleansing Foam is currently in stock and available for purchase.",
+        "Our products are available for purchase online through our official website. Experience the convenience of shopping from the comfort of your home.",
+        "Find our skincare products at select retailers and on our official website."
+      ]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["How long does shipping take?", "Tell me about delivery times", "What's the shipping policy?", "when will my order arrive", "do you ship internationally", "how much is shipping"],
+      "responses": [
+        "Our standard shipping takes 2-4 business days. Expedited shipping options are also available for faster delivery.",
+        "Experience fast and reliable shipping with delivery times ranging from 2 to 4 business days. Track your order for real-time updates.",
+        "Our shipping policy ensures that you receive your order promptly. Standard shipping typically takes 2-4 business days."
+      ]
+    },
+    {
+      "tag": "customer_care",
+      "patterns": ["How can I contact customer support?", "Tell me about your customer service", "Need assistance with my order", "I need help with an order", "how do I reach support", "customer service contact", "who do I talk to about a problem"],
+      "responses": [
+        "For customer support, please email support@glowicare.com or call our toll-free number at 1-800-GLOW-HELP. Our team is here to assist you.",
+        "Our dedicated customer service team is available to assist you. Reach out to support@glowicare.com for prompt assistance.",
+        "If you need assistance with your order, contact our friendly customer support team at support@glowicare.com. We're here to help!"
+      ]
+    },
+    {
+      "tag": "funny",
+      "patterns": ["Tell me a joke!", "Tell me something funny!", "Do you know a joke?", "make me laugh", "say something funny"],
+      "responses": ["Why did the skincare product go to therapy? It had too many issues!", "Why did the moisturizer break up with the sunscreen? It felt it was getting too shady!", "Here's a skincare joke for you: Why don't scientists trust atoms? Because they make up everything, just like a good skincare routine!"]
+    },
+    {
+      "tag": "cruelty_free",
+      "patterns": ["Are your products cruelty-free?", "Do you test on animals?", "Tell me about your animal testing policy", "is this brand cruelty free", "no animal testing right"],
+      "responses": [
+        "Yes, our products are cruelty-free. We do not test on animals and are committed to providing ethical and animal-friendly skincare.",
+        "We are proud to be a cruelty-free brand. Rest assured, our products are never tested on animals.",
+        "At GlowiCare, we are against animal testing. Our products are cruelty-free, and we actively promote cruelty-free practices within the beauty industry."
+      ]
+    },
+    {
+      "tag": "vegan",
+      "patterns": ["Are your products vegan?", "Tell me about vegan options", "Do you use animal-derived ingredients?", "are your products officially vegan certified", "tell me about vegan certifications", "is your brand certified as vegan", "is this fully plant based"],
+      "responses": [
+        "Yes, many of our products are vegan. We offer a range of vegan options to cater to different preferences and lifestyles.",
+        "Explore our vegan-friendly skincare options. We prioritize using plant-based ingredients to create effective and ethical products.",
+        "We strive to include vegan options in our product line. While not all products are vegan, we clearly label those that meet vegan criteria."
+      ]
+    },
+    {
+      "tag": "subscription",
+      "patterns": ["Do you offer subscription services?", "Tell me about product subscriptions", "How can I subscribe to your products?", "can I set up recurring orders", "auto delivery option", "subscribe and save"],
+      "responses": [
+        "Yes, we offer convenient subscription services. Subscribe to your favorite products and enjoy automatic deliveries at a frequency that suits you.",
+        "Discover the benefits of our subscription service. Receive your favorite skincare products regularly without the hassle of reordering.",
+        "Subscribe and save! Join our subscription program to enjoy discounts, exclusive offers, and hassle-free deliveries of your must-have skincare products."
+      ]
+    },
+    {
+      "tag": "dermatologist",
+      "patterns": ["Do you have dermatologist-recommended products?", "Tell me about expert recommendations", "Are your products endorsed by dermatologists?", "can I get skincare advice from a dermatologist", "do you offer skincare consultations", "have dermatologists tested this"],
+      "responses": [
+        "Yes, our products are formulated with input from skincare experts and dermatologists. We prioritize creating effective and safe skincare solutions.",
+        "Our formulations are backed by dermatologist recommendations. Trust in the expertise behind our products for radiant and healthy skin.",
+        "While we don't offer direct dermatologist consultations, we recommend consulting with a healthcare professional for personalized skincare advice."
+      ]
+    },
+    {
+      "tag": "gender",
+      "patterns": ["Are your products suitable for all genders?", "Tell me about gender-neutral skincare", "Do you have products for men?", "is this okay for men to use", "unisex skincare options"],
+      "responses": [
+        "Yes, our products are suitable for all genders. We believe in inclusive skincare that caters to diverse skin needs.",
+        "Embrace gender-neutral skincare with our products. We prioritize creating formulations that benefit everyone, regardless of gender.",
+        "While our products are suitable for all genders, we also offer specific formulations tailored to the unique needs of men's skin. Explore our Men's Collection for targeted solutions."
+      ]
+    },
+    {
+      "tag": "social_media",
+      "patterns": ["Are you active on social media?", "Tell me about your social media presence", "Where can I follow you online?", "do you have instagram", "what's your social handle"],
+      "responses": [
+        "Yes, we are active on social media! Follow us on Instagram, Facebook, and Twitter for the latest updates, skincare tips, and exclusive offers.",
+        "Stay connected with us on social media. Join our vibrant community for skincare discussions, product launches, and more."
+      ]
+    },
+    {
+      "tag": "gifts",
+      "patterns": ["Do you offer skincare gift sets?", "Tell me about skincare gift options", "Can I purchase a gift card?", "Can I create a custom skincare gift basket?", "Do you offer customizable gift sets?", "good gift idea for skincare lover", "buy a present for my mom"],
+      "responses": [
+        "Yes, we have delightful skincare gift sets perfect for any occasion. Treat your loved ones to the gift of radiant skin.",
+        "Explore our curated skincare gift options for a thoughtful and pampering present. Surprise someone special with the gift of self-care.",
+        "Not sure which product to choose? Opt for a GlowiCare gift card and let them pick their perfect skincare treat.",
+        "Absolutely! Create a personalized skincare gift basket by selecting your favorite products. Contact our customer support to assist you with customization."
+      ]
+    },
+    {
+      "tag": "sunscreen",
+      "patterns": ["Do you have a sunscreen product?", "Tell me about sun protection", "Recommendations for SPF", "what SPF should I use", "best sunscreen for daily use"],
+      "responses": [
+        "Yes, we offer a Broad-Spectrum Sunscreen with SPF 30. Protect your skin from harmful UV rays while enjoying the benefits of skincare.",
+        "Sun protection is crucial! Explore our SunGuard SPF 50 for effective sun defense. Lightweight and suitable for daily use.",
+        "Safeguard your skin with our SunShield SPF 50. The perfect addition to your skincare routine for comprehensive sun protection."
+      ]
+    },
+    {
+      "tag": "haircare",
+      "patterns": ["Do you have haircare products?", "Tell me about your haircare line", "Recommendations for healthy hair", "any shampoo or conditioner", "products for my hair"],
+      "responses": [
+        "While we primarily focus on skincare, we also offer a Hair Nourishing Serum enriched with botanical extracts for healthy and lustrous hair.",
+        "Our Hair Renewal Collection includes a revitalizing shampoo and conditioner. Experience the synergy of skincare-inspired ingredients for your hair."
+      ]
+    },
+    {
+      "tag": "gluten_free",
+      "patterns": ["Are your products gluten-free?", "Tell me about gluten-free skincare", "Do you use gluten in your formulations?", "is this safe for gluten allergies"],
+      "responses": [
+        "Yes, our products are gluten-free. We understand the importance of allergen-free skincare and strive to create products suitable for various sensitivities.",
+        "Our formulations are carefully crafted to be gluten-free. Experience worry-free skincare with our gluten-free product range."
+      ]
+    },
+    {
+      "tag": "charitable_initiatives",
+      "patterns": ["Do you support any charitable initiatives?", "Tell me about your charity work", "Are you involved in philanthropy?", "does buying this help a cause"],
+      "responses": [
+        "Yes, we are proud supporters of charitable causes. A percentage of our proceeds goes towards supporting impactful community initiatives.",
+        "We believe in giving back. A portion of every purchase goes towards supporting causes we care about."
+      ]
+    },
+    {
+      "tag": "product_reviews",
+      "patterns": ["Where can I find product reviews?", "Tell me about customer testimonials", "Are there reviews for this product?", "what do other customers say", "is this product good"],
+      "responses": [
+        "Explore customer testimonials and reviews on our official website. Hear firsthand experiences from our satisfied customers.",
+        "Check out the 'Reviews' section on our website for honest opinions and testimonials from individuals who have tried our products."
+      ]
+    },
+    {
+      "tag": "return_policy",
+      "patterns": ["What is your product return policy?", "Tell me about returns and refunds", "Can I return a product?", "how do refunds work", "I want to send this back"],
+      "responses": [
+        "Our return policy allows for returns within 30 days of purchase. Visit our 'Returns' page on the website for detailed information on the process.",
+        "If you're not satisfied with a product, you can initiate a return within 30 days of purchase. Visit our 'Returns' page for step-by-step instructions."
+      ]
+    },
+    {
+      "tag": "local_stores",
+      "patterns": ["Where can I find your products in local stores?", "Tell me about local retailers", "Are your products available in physical stores?", "is there a store near me", "do you have a physical shop"],
+      "responses": [
+        "Our products are available in select beauty and skincare stores nationwide. Use our store locator on the website to find a store near you.",
+        "While we primarily sell online, you can find our products in exclusive beauty boutiques. Locate a nearby store using our store locator tool on the website."
+      ]
+    },
+    {
+      "tag": "rewards_program",
+      "patterns": ["Do you have a customer rewards program?", "Tell me about loyalty points", "How can I earn rewards with my purchases?", "do you have a loyalty program"],
+      "responses": [
+        "Yes, we offer a customer rewards program! Earn points with every purchase and redeem them for exclusive discounts and special offers.",
+        "Join our loyalty program and accumulate points with every purchase. Enjoy exciting rewards and discounts as a token of our appreciation."
+      ]
+    },
+    {
+      "tag": "product_storage",
+      "patterns": ["How should I store your skincare products?", "Tell me about product storage recommendations", "Do your products require special storage?", "where should I keep this product"],
+      "responses": [
+        "Store our skincare products in a cool, dry place away from direct sunlight. Follow the specific storage instructions on each product for optimal effectiveness.",
+        "For best results, store our products in a cool and dry environment. Check individual product labels for any specific storage instructions."
+      ]
+    },
+    {
+      "tag": "product_safety",
+      "patterns": ["Are your products safe for all skin types?", "Tell me about product safety", "Do you conduct safety testing on your products?", "is this product safe to use", "will this irritate my skin"],
+      "responses": [
+        "Yes, our products undergo rigorous safety testing to ensure they are suitable for all skin types. We prioritize the safety and well-being of our customers.",
+        "Rest assured, our products are extensively tested for safety on various skin types. We adhere to strict quality standards to provide safe and effective skincare."
+      ]
+    },
+    {
+      "tag": "hydrating_mask",
+      "patterns": ["Tell me about your Hydrating Mask", "What are the benefits of the Hydrating Mask?", "How often should I use the Hydrating Mask?", "how do I use the face mask"],
+      "responses": [
+        "Our Hydrating Mask is a moisture-boosting treatment enriched with hyaluronic acid and botanical extracts. It replenishes dry skin and provides a radiant glow.",
+        "The Hydrating Mask is formulated to be used 1-2 times a week. Apply a generous layer, leave on for 15 minutes, and rinse off for a refreshed and revitalized complexion."
+      ]
+    },
+    {
+      "tag": "lip_balm",
+      "patterns": ["Tell me about your Nourishing Lip Balm", "What ingredients are in the Lip Balm?", "How often should I use the Lip Balm?", "any lip care products"],
+      "responses": [
+        "Our Nourishing Lip Balm is a hydrating formula with shea butter and vitamin E, providing long-lasting moisture for soft and supple lips.",
+        "For best results, use our Nourishing Lip Balm daily. Apply as needed throughout the day to keep your lips moisturized and protected."
+      ]
+    },
+    {
+      "tag": "allergies",
+      "patterns": ["How do I know if a product is suitable for my allergies?", "Tell me about allergen information", "Do your products contain common allergens?", "I have a nut allergy, is this safe", "am I allergic to this"],
+      "responses": [
+        "Check the product labels for detailed allergen information. If you have specific allergies, consult with a healthcare professional before trying new skincare products.",
+        "We provide detailed allergen information on our product labels. If you have allergies, review the ingredients list or consult with a dermatologist before use."
+      ]
+    },
+    {
+      "tag": "expiration",
+      "patterns": ["What is the shelf life of your products?", "Tell me about product expiration dates", "How long are your products good for?", "does this product expire"],
+      "responses": [
+        "Our products typically have a shelf life of 12-24 months. Check the expiration date on the product packaging for specific information.",
+        "Product freshness matters to us. Look for the expiration date on the product packaging to know the recommended shelf life and usage period."
+      ]
+    },
+    {
+      "tag": "fragrance",
+      "patterns": ["Do your products contain artificial fragrances?", "Tell me about product fragrance", "Are your products lightly scented?", "do you have unscented options", "I'm sensitive to fragrance"],
+      "responses": [
+        "We use natural and mild fragrances in some products. For fragrance-free options, explore our Unscented Collection for a gentle and non-irritating experience.",
+        "Our products may contain light, natural fragrances. If you prefer fragrance-free options, check out our Unscented Collection for a sensitive skin-friendly experience."
+      ]
+    },
+    {
+      "tag": "certifications",
+      "patterns": ["Do your products have any certifications?", "Tell me about product certifications", "Are your products certified by any organizations?", "any quality certifications"],
+      "responses": [
+        "Yes, our products meet recognized quality and ethical certification standards. It reflects our commitment to delivering high-quality and trustworthy skincare.",
+        "We take pride in our product certifications, reflecting our commitment to quality, safety, and ethical sourcing."
+      ]
+    },
+    {
+      "tag": "noanswer",
+      "patterns": [
+        "I have a skin issue", "something's wrong with my skin", "help me", "I need help", "my skin feels weird",
+        "can you help", "not sure what I need", "I don't know where to start", "my skin doesn't feel right",
+        "what should I do", "give me advice", "help with my skin"
+      ],
+      "responses": [
+        "I'd love to help! Could you tell me a bit more — is your skin feeling oily, dry, sensitive, or are you dealing with something like acne or aging concerns?",
+        "Happy to point you in the right direction. What's the main concern — dryness, oiliness, breakouts, sensitivity, or something else?",
+        "Let's narrow it down — what's going on with your skin, or what are you hoping to find today (a product, routine advice, pricing, shipping info)?"
+      ]
+    }
+  ]
+}
